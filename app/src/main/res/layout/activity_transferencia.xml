@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vermelho"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="24dp">
+
+        <TextView
+            android:id="@+id/titulo_transferencia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/caixa_texto"
+            android:padding="30dp"
+            android:text="TRANSFERÊNCIA"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginTop="32dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/edit_conta_destino"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/caixa_texto"
+            android:ems="10"
+            android:hint="Número da conta"
+            android:inputType="number"
+            android:padding="25dp"
+            android:textSize="20sp"
+            android:layout_marginTop="24dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/titulo_transferencia" />
+
+        <EditText
+            android:id="@+id/edit_valor_transferencia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/caixa_texto"
+            android:ems="10"
+            android:hint="Valor"
+            android:inputType="numberDecimal"
+            android:padding="25dp"
+            android:textSize="20sp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/edit_conta_destino" />
+
+        <TextView
+            android:id="@+id/text_contas_validas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/caixa_texto"
+            android:padding="15dp"
+            android:text="Contas válidas:\n12345, 67890"
+            android:textAlignment="center"
+            android:textSize="14sp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/edit_valor_transferencia" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/bt_confirmar_transferencia"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/botao"
+            android:text="TRANSFERIR"
+            android:textColor="@color/vermelho"
+            android:layout_marginTop="24dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/text_contas_validas" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/bt_voltar_transferencia"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/botao"
+            android:text="VOLTAR"
+            android:textColor="@color/vermelho"
+            android:layout_marginTop="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/bt_confirmar_transferencia" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
